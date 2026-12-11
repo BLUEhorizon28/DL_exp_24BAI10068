@@ -1,0 +1,16 @@
+{
+  "dataset_size": 5572,
+  "accuracy": 97.67,
+  "precision": 94.24,
+  "recall": 87.92,
+  "confusion_matrix": [
+    [
+      958,
+      8
+    ],
+    [
+      18,
+      131
+    ]
+  ]
+}

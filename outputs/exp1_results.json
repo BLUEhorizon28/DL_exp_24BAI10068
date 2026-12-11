@@ -1,0 +1,6 @@
+{
+  "final_test_accuracy": 97.65,
+  "final_train_loss": 0.0207,
+  "epochs": 8,
+  "device": "cuda"
+}
